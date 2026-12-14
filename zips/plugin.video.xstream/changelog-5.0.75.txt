@@ -1,0 +1,245 @@
+xStream 5.0.75
+
+Enthaltene Seiten
+- einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Kinox, Megakino, OHA,
+  Serienstream, Streamcloud, WNT TV
+
+Neu und verbessert
+- Serienstream verlangt kein Benutzerkonto mehr: E-Mail und Passwort unter
+  Einstellungen > Konto entfallen (sie wurden längst nicht mehr benutzt)
+- Trailer: auf der Seite eines Films oder einer Serie steht neben „Info“ der
+  Knopf „Trailer“, wenn TMDB einen kennt - deutsch, sonst englisch, bei Serien
+  der der gezeigten Staffel. Hat eine Staffel einen eigenen Trailer, steht er
+  auch als erste Kachel vor ihren Folgen. Die Trailer liegen bei YouTube; das
+  YouTube-Addon und eine Anmeldung braucht es nicht
+- Neue Seite WNT TV (wnttv.com, World Nineball Tour: Pool-Billard, dazu
+  Snooker, Darts, Tischtennis) - braucht ein WNT-TV-Abo. Im Menü Live &
+  demnächst (laufende Übertragungen rot mit LIVE, kommende mit Tag und
+  Uhrzeit), Neueste Videos, Turniere (ganze Sessions, je Turnier mit Anzahl),
+  Highlights, Zusatzinhalte und die Suche. Ein Livestream, der schon vorbei
+  ist, spielt die Aufzeichnung. Anmeldung beim ersten Abspielen oder über
+  „Anmelden“ im Menü: E-Mail und Passwort stehen unter Einstellungen > Konto
+  (fehlen sie, fragt xStream danach). Die Seite verlangt dabei ein Bild-
+  Captcha - xStream zeigt das Bild über der Tastatur, abtippen muss man es
+  selbst. Danach bleibt die Anmeldung bestehen (wird im Hintergrund erneuert),
+  das Captcha kommt nur selten wieder. Nicht in der globalen Suche. Videos
+  starten nach wenigen Sekunden: xStream gibt Kodi nur die gewählte
+  Qualitätsstufe (Einstellung „Bevorzugte Qualität“, sonst die beste), nicht
+  alle fünf - mit allen dauerte es bis zum Bild 15 Sekunden. Ein zweiter
+  Start desselben Videos (Fortsetzen) holt den Link aus dem Zwischenspeicher
+- Schnellerer Start, wenn die Seite den Stream selbst liefert (WNT TV,
+  OHA-Direktlinks): ResolveURL wird dafür nicht mehr geladen, das sparte
+  auf dem Fire TV Cube einige Sekunden vor jedem Start
+- Meine Liste (Hauptmenü, unter der globalen Suche): die Serien und Filme aus
+  den Kodi-Favoriten auf einer Seite im Stil der Portalseite. Oben der
+  markierte Titel mit Cover, Eckdaten, Beschreibung (bei einer Folge deren
+  eigene) und den Knöpfen „Fortsetzen“/„Abspielen“ und „Zur Serie“, darunter
+  Zeilen wie bei Netflix - Hoch/Runter wechselt die Zeile mit weicher
+  Animation (die Zeilen gleiten an ihren Platz, der Kopf blendet über), die
+  nächste lugt unten hervor, je Zeile bleibt die markierte Kachel gemerkt:
+  Weiterschauen (angefangene Folgen und Filme, sonst die nächste Folge;
+  zuletzt gesehen zuerst), Neue Folgen (letzte 30 Tage, noch nicht gesehen),
+  Demnächst (nächste 30 Tage, auch Staffelstarts), Meine Serien (nur die mit
+  offenen Folgen), Meine Filme, Alles gesehen (auch laufende Serien, deren nächste
+  Folge erst kommt - mit ihrem Erscheinen stehen sie wieder unter Meine
+  Serien) und von Serienstream („Beliebte Serien“) „Neue Staffeln diese
+  Woche“ und „Meistgesehen gerade“. Kacheln mit einer Folge starten sie
+  gleich (über die Portalseite, mit Wiedergabeliste der Staffel), sonst
+  öffnet ein Klick die Portalseite. Derselbe Film von zwei Seiten steht nur
+  einmal da. Die TMDb-Angaben werden gemerkt (Serien 12 Stunden, Filme 7
+  Tage), die Serienstream-Zeilen 6 Stunden - nur das erste Öffnen dauert ein
+  paar Sekunden. Abschaltbar unter Allgemein
+- Neue Seite OHA (oha.to): Filme und Serien, die Quellen kommen über die
+  TMDb-Nummer. Im Menü aktuelle Kinofilme, beliebte Filme, beliebte Serien und
+  die Suche; auch in der globalen Suche. Die Listen zeigen nur Titel, zu denen
+  OHA Quellen hat. Hoster wie VOE, Doodstream, Filemoon, Supervideo; OHAs
+  eigene Direktlinks und Veev stehen am Ende der Liste (brauchen oft lange bis
+  zum Start)
+- TMDb-Angaben gehören zum richtigen Film: Titel und Jahr der Seite müssen zum
+  Treffer passen. Bisher nahm xStream im Zweifel den ersten Treffer - „Dune“
+  von 1984 bekam Cover, Darsteller und Portalseite des Films von 2021, ebenso
+  „Halloween“ (2018), „Der König der Löwen“ (2019), „Shōgun“ (2024). Passt
+  nichts, bleibt es bei den Angaben der Seite. Megakino-Serien („… - 4
+  Staffel“) finden jetzt ihren Eintrag
+- Globale Suche: eine Seite, die bis zum Zeitlimit nicht antwortet, wird für
+  10 Minuten ausgesetzt (mit Meldung) - die nächsten Suchen warten nicht
+  wieder auf sie. Dieselbe Suche innerhalb von 15 Minuten kommt sofort aus dem
+  Zwischenspeicher (z.B. „Suchen“ im Infodialog). „Cache leeren“ hebt beides auf
+- VOE: geht ein Link auf einer Ausweichadresse nicht (unbekannt oder
+  abgeschaltet), versucht xStream dasselbe Video über voe.sx
+- Die Hosterliste eines Films bzw. einer Folge wird 30 Minuten gemerkt: ein
+  zweiter Aufruf (Hoster ging nicht, Auswahl abgebrochen, noch einmal über
+  die Portalseite) fragt die Seite nicht erneut. Der Link des gewählten
+  Hosters wird trotzdem jedes Mal frisch aufgelöst; liefert die Seite zu
+  einem gemerkten Link nichts mehr, holt xStream die Liste neu. Bei
+  Serienstream nur 4 Minuten - dessen Links laufen nach wenigen Minuten ab
+- Suchansicht: die Bildschirmtastatur ist wie eine deutsche Tastatur
+  angeordnet (QWERTZ), oben die Zahlen; dazu Komma und Punkt
+- Menü-Taste im Player: nach dem Wechsel zur nächsten Folge („Nächste Folge“,
+  Weiter) öffnete sie manchmal keinen Infodialog mehr - die vorige Folge
+  löschte beim Wechsel die Angaben der neuen
+- Start von außen (z.B. eine KI über Kodis JSON-RPC): an den Link einer
+  Folge bzw. eines Films lassen sich Hoster und Sprache anhängen, etwa
+  „&hoster=VOE&lang=DE“. Dann fragt xStream nicht nach dem Hoster: nur Hoster
+  dieser Sprache, die genannten zuerst (mehrere mit Komma, Teil des Namens
+  genügt); geht keiner davon, die übrigen der Sprache. Gibt es keinen in der
+  Sprache, kommt die Meldung „Kein Hoster in der Sprache …“
+- Portalseite für Filme und Serien: ein Klick auf einen Film oder eine Serie
+  öffnet eine Seite mit Cover, Beschreibung, Jahr, FSK, Bewertung und
+  Hauptdarstellern, dazu „Fortsetzen“ bzw. „Abspielen“ und „Info“ (der
+  TMDb-Infodialog). Bei Serien darunter die Staffeln als Knöpfe und die
+  Folgen mit Standbild von TMDb und rotem Fortschrittsbalken. Knopf und
+  Folgenliste zeigen die anstehende Folge: über alle Staffeln die Folge,
+  nach der nur noch ungesehene kommen - angefangen wird sie fortgesetzt,
+  ganz gesehen (ab 90 Prozent) kommt die danach, auch über den
+  Staffelwechsel; ist die geplant, zeigt der Knopf „Demnächst“. Ohne
+  gesehene Folge die erste Folge der ersten Staffel. Wann eine Folge gespielt
+  wurde, spielt keine Rolle. Ist eine Staffel zu Ende gesehen, wechselt die
+  Liste danach zur nächsten. Ist eine Folge markiert, steht oben ihre Beschreibung statt
+  der der Serie. Folgen in den Listen starten weiter direkt. Das Kontextmenü
+  bietet den alten Weg (Staffelliste bzw. Abspielen); abschaltbar unter
+  Allgemein → Darstellung. Kontextmenü (Menü-Taste) auf einem Staffelknopf
+  bzw. einer Folge: als gesehen oder ungesehen markieren (der Fokus bleibt
+  dabei auf Knopf bzw. Folge). Die Seite steht
+  sofort da: Platzhalter für Staffeln und Folgen, die sich füllen, sobald
+  die Angaben kommen - Titel und Standbilder von TMDb kommen nach. Danach
+  lädt die Seite im Hintergrund die Standbilder aller Staffeln in Kodis
+  Bildercache, damit sie beim Wechsel der Staffel sofort da sind. Rot ist
+  der Staffelknopf erst, wenn die Folgen der Staffel geladen sind. Die
+  Staffelknöpfe zeigen, wie weit die Staffel gesehen ist: links heller
+  gefüllt (angefangene Folgen zählen anteilig, ab 90 Prozent ganz)
+- Eigene Suchansicht (Vorschau, ab Werk aus - Allgemein → Suche): statt
+  Kodis Tastatur eine Ansicht im Stil der Portalseite mit eigener
+  Bildschirmtastatur. Schon beim Tippen erscheinen Vorschläge: Filme und
+  Serien mit Cover (IMDb ergänzt angefangene Wörter, TMDb liefert die
+  deutschen Titel), dazu passende Einträge aus dem Suchverlauf; bei leerem
+  Feld der ganze Verlauf und die beliebtesten Titel der Woche. Ein markiertes
+  Cover zeigt Titel, Jahr, Bewertung und Beschreibung. Gilt für die globale
+  Suche und die Titelsuche der Seiten. OK auf dem Suchfeld öffnet Kodis
+  Tastatur (z.B. für die Handy-App); Play sucht, Zurückspulen löscht,
+  Vorspulen setzt ein Leerzeichen. Der Verlauf des Suche-Plugins wird beim
+  ersten Mal übernommen; Verlauf, Größe, Vorauswahl der letzten Suche und
+  Vorschläge sind einstellbar, ein Eintrag lässt sich über die Menü-Taste
+  entfernen
+- Kodi-Favoriten: eine Serie oder ein Film, der aus einer xStream-Liste zu
+  den Favoriten hinzugefügt wird, öffnet von dort die Portalseite.
+  Serienstream „Meine Favoriten (letzte X Tage)“ erkennt diese Favoriten
+  (bisher: keine Folgen, weil Kodi ihren Link nicht nennt). Auch „Serie zu
+  Kodi-Favoriten hinzufügen“ legt einen Favoriten an, der die Portalseite
+  öffnet (mit Cover)
+- Infodialog: „Suchen“ funktioniert auch, wenn die Portalseite aus einem
+  Kodi-Favoriten geöffnet wurde (die Ergebnisse öffnen sich dann in der
+  Videoansicht; bisher passierte nichts)
+- Serienstream: gespeicherte Links mit einer alten Adresse der Seite (z.B.
+  s.to aus älteren Favoriten) gehen über die eingestellte Domain
+- Folgen einer Staffel als Wiedergabeliste: der Player zeigt Zurück/Weiter, am
+  Ende einer Folge startet die nächste; abschaltbar unter Allgemein → Darstellung
+- Die Wiedergabeliste gibt es bei Serienstream, Filmpalast, Streamcloud und
+  Kinokiste; bei Serienstream auch aus „Meine Favoriten“, „Letzte X Tage“ und
+  „Neueste Episoden“ - dort mit den direkt anschließenden Folgen, die in der
+  Liste stehen (erscheint eine Staffel auf einmal, führt der Kalender nur die
+  erste und die letzte Folge; dann bleibt es bei der einzelnen Folge)
+- Die Wiedergabeliste gibt es auch beim Start aus der Portalseite (Knopf und
+  Folgen). Bisher lief die Folge dort allein - ohne Zurück/Weiter, am Ende ging
+  es nicht weiter. Bei einer angefangenen Folge fragt xStream wie Kodi, ob es
+  am Lesezeichen weitergehen soll
+- Beim Weiterschalten in der Wiedergabeliste wird nicht nach dem Hoster gefragt:
+  zuerst der Hoster der vorigen Folge (mit Sprache), sonst die übrigen.
+  Läuft die nächste Folge, versucht xStream keinen weiteren Hoster mehr und die
+  Wiedergabeliste bleibt erhalten (auch nach „Abspann überspringen“)
+- Geplante Folgen (Serienstream, noch nicht ausgestrahlt) kommen nicht mehr in
+  die Wiedergabeliste; findet sich für eine Folge der Wiedergabeliste kein
+  Hoster, endet sie dort, statt dass Kodi an der nächsten hängen bleibt
+- Automatische Hosterwahl und Weiterschalten in der Wiedergabeliste: löst der
+  erste Hoster nicht auf, spielt jetzt wirklich der nächste. Bisher bekam Kodi
+  schon beim ersten Fehlschlag eine Absage - es übersprang die Folge, und der
+  Link des zweiten Hosters kam nicht mehr an
+- Auswahldialog: lässt sich der gewählte Hoster nicht auflösen, endet die
+  Wiedergabeliste dort, statt dass Kodi ungefragt die nächste Folge nimmt
+- Wechselt Kodi mitten in einer Folge zur nächsten (Weiter-Taste, „Nächste
+  Folge“ beim Abspann), endet die Überwachung der alten Folge. Bisher lief sie
+  neben der neuen weiter
+- Listen: Angaben eines Eintrags (TMDb-Nummer, Staffel, Folge) gehen nicht mehr
+  auf die folgenden Einträge über. Ein Film ohne TMDb-Treffer bekam bisher beim
+  Abspielen die Darsteller und die IMDb-Nummer des Films davor (falsche
+  Untertitel); bei Megakino und Kinox zeigten alle Einträge einer Seite Jahr,
+  Bewertung und Hintergrundbild des ersten
+- Kinokiste: Folgen tragen den Seriennamen (bisher stand „Episode 5“ als Serie
+  im Player)
+- Die Änderungsliste erscheint nach einer Neuinstallation nur noch einmal je
+  Version; Fehlermeldungen nennen Datei und Zeile
+- Untertitel (a4kSubtitles) finden die Folge: der Player gibt auch die
+  IMDb-Nummer der Serie mit
+- Intro, Rückblick, Abspann und Vorschau überspringen ist eingebaut - die
+  Zeiten kommen von TheIntroDB (theintrodb.org), der Ablauf ist aus dessen
+  Addon übernommen. Unter Allgemein → „Intro, Rückblick und Abspann
+  überspringen“ je Abschnitt: Knopf, automatisch oder aus, dazu ein eigener
+  Versatz (Standard 2 Sekunden vor dem Ende des Abschnitts). Ein Abspann bis
+  zum Schluss startet die nächste Folge der Wiedergabeliste („Nächste Folge“).
+  Der Knopf im Stil der Portalseite steht für Intro und Rückblick links unten,
+  für Abspann und Vorschau rechts unten; OK springt, Zurück blendet ihn aus.
+  Das Addon TheIntroDB wird nicht mehr gebraucht - solange es aktiv ist,
+  überspringt xStream nicht selbst (sonst kämen zwei Knöpfe)
+- Infodialog („Erweiterte Info“, Menü-Taste im Player) neu aufgebaut:
+  - Film-/Serienseite mit dem Kopf der Portalseite: großer Titel, Eckdaten
+    (Jahr, FSK, Staffeln bzw. Laufzeit, Genre, Bewertung), Handlung, „Mit …“,
+    darunter die Darsteller; Knöpfe Schließen (beim Öffnen markiert), Suchen,
+    Darsteller, Empfohlen, Details. „Schließen“ steht in allen Ansichten unten;
+    die Knöpfe sind so breit wie die Cover und stehen bündig darunter
+  - Ein Cover öffnet dessen Film-/Serienseite, ein Darsteller seine
+    Personenseite; gesucht wird nur über den Knopf „Suchen“
+  - Die Zurück-Taste führt zur vorigen Ansicht (an dieselbe Stelle), erst auf
+    der ersten Seite schließt sie den Dialog
+  - Darsteller: unter den Darstellern die übrigen Filme und Serien des gerade
+    markierten Darstellers
+  - Serien zeigen die Darsteller aller Staffeln (bisher nur die der letzten
+    Staffel - bei Emergency Room fehlte George Clooney), Hauptbesetzung zuerst,
+    mit Rolle und Zahl der Folgen
+  - Empfohlen: oben nur die Überschrift, darunter die TMDb-Empfehlungen als
+    Cover, darunter Titel, Eckdaten (Jahr, FSK, Staffeln bzw. Laufzeit, Genre,
+    Bewertung) und Handlung des markierten Titels - wie auf der
+    Film-/Serienseite und der Portalseite
+  - Personenseite: Geburtstag mit Alter in Klammern („12.03.1965 (61 Jahre)“),
+    bei Verstorbenen der Todestag mit dem Alter beim Tod („† 05.06.2010 (mit
+    69 Jahren)“), Geburtsort, Biografie, Filme und Serien ohne Talkshows und
+    Gastauftritte vorne; im Hintergrund ein Porträt der Person
+  - Größere Schrift für Beschreibungen und Überschriften, Beschriftungen
+    übersetzt; die Reihen haben ein Ende statt sich zu wiederholen
+  - Kacheln (Darsteller, Filme, Serien): dunkles Band hinter der Beschriftung,
+    damit die weiße Schrift auch auf hellen Bildern lesbar ist
+  - Aus dem Player öffnet er bei den Darstellern; das Video pausiert und bleibt
+    bei einer Suche angehalten. Abschaltbar unter Allgemein → Darstellung
+  - Auch bei Staffeln und Folgen (zeigt die Serie) und bei den Serienköpfen in
+    „Meine Favoriten“
+- Bei Pause blendet der Player Poster und Inhalt ein (wie die Info-Taste);
+  abschaltbar unter Allgemein → Darstellung. Die Beschreibung fehlt nicht mehr
+  bei Folgen aus der Portalseite, bei Folgen, zu denen die Wiedergabeliste
+  weiterschaltet, und bei Filmen aus der Portalseite oder den Kodi-Favoriten
+  (bisher stand dort nur das Cover)
+- Der Player weiß, ob eine Folge oder ein Film läuft: oben steht bei Folgen
+  der Serienname; dazu die Darsteller von TMDb
+- Spürbar schnellere Menüs und Listen: ResolveURL wird erst beim Abspielen geladen
+- Hosterliste baut sich schneller auf
+- Beschreibungen und TMDb-Daten bleiben die vollen 7 Tage im Zwischenspeicher
+- Serienstream: „Meine Favoriten“ lädt die Kalenderwochen gleichzeitig
+- Neues Logo und neues Artwork (Icon, Fanart, Banner, Menü-Icons)
+- Schnelleres Hauptmenü: Seiten werden nur noch nach einer Änderung neu geladen
+- Die Globale Suche steht im Hauptmenü immer an erster Stelle (Schalter entfernt)
+- Globale Suche mit Zeitlimit: langsame Seiten halten die Suche nicht mehr auf
+- Hoster, die wiederholt scheitern, rutschen in der Auswahl ans Ende
+- Serienstream: Doodstream steht in der Hosterauswahl ganz hinten - die Seite gibt
+  den Link derzeit nur hinter einer Cloudflare-Prüfung heraus, die nicht zu
+  bestehen ist
+- Einstellung „Hosterauswahl“: der Standardwert ist jetzt richtig „Dialog“ (vorher
+  eine ungültige Textnummer); „Hoster-Liste prüfen und sortieren“ ist bei
+  automatischer Hosterwahl ausgegraut, dort wird ohnehin immer sortiert
+- Verständliche Fehlermeldungen beim Abspielen: Hoster und Grund statt
+  „nicht auflösbar“
+- Zeitlimit für jede einzelne Anfrage; Domainprüfung höchstens einmal am Tag
+- Film- und Serieninfos von TMDb (Cover, Beschreibung, Bewertung) mit Zwischenspeicher
+- FlareSolverr-Anbindung für Seiten hinter Cloudflare
+- Serienstream: Anmeldung und klare Meldung, wenn ein Hoster-Link hinter der
+  Captcha-Schranke liegt
+- „Support Informationen anzeigen“ nennt die Version jedes Plugins und den
+  Zustand von FlareSolverr
+- ResolveURL-Updates nur noch aus Gujals offiziellem Stand
