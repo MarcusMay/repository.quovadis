@@ -1,10 +1,36 @@
-xStream 5.0.75
+xStream 5.0.78
 
 Enthaltene Seiten
 - einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Kinox, Megakino, OHA,
   Serienstream, Streamcloud, WNT TV
 
 Neu und verbessert
+- „Nächste Folge“ am Ende einer Folge zählt jetzt sichtbar herunter
+  („Nächste Folge in 10 s“, „… 9 s“ …) und startet die nächste Folge dann
+  selbst. OK startet sofort, Zurück bricht ab; pausiert das Video, hält der
+  Countdown an. Einstellbar unter „Intro, Rückblick und Abspann
+  überspringen“: „Nächste Folge automatisch nach“, ab Werk 10 Sekunden,
+  0 = nur der Knopf wie bisher
+- Seite eines Films oder einer Serie: neuer Knopf „Favorit“ zwischen „Info“
+  und „Trailer“. Er legt einen Kodi-Favoriten an, der diese Seite öffnet (er
+  erscheint damit auch unter Meine Liste). Steht der Titel schon in den
+  Favoriten, zeigt der Knopf einen Haken statt des Plus; ein Druck darauf
+  entfernt ihn nach einer Rückfrage aus den Favoriten (auch ältere Formen
+  desselben Titels, z. B. aus Serienstream „Serie zu Kodi-Favoriten“)
+- Kontextmenü „Zur Detailseite“: bei Filmen deren Seite, bei Folgen die
+  Seite der Serie - auch in Serienstream „Meine Favoriten“ und „Letzte X
+  Tage“ und in den Folgenlisten aller Seiten (bei Filmpalast, Kinox, OHA und
+  Streamcloud auch an den Staffeln)
+- Gleichnamige Serien: bei Serien mit Jahr im Namen („Scrubs (2026)“) sucht
+  xStream bei TMDB jetzt mit diesem Jahr. Bisher traf es die ältere Serie
+  (Scrubs von 2001): mit deren Jahr im Folgentitel, deren Beschreibungen bei
+  Pause und deren TMDB-Nummer. Die Seite einer Serie, deren Link nur den
+  Namen kennt (Meine Liste, Kodi-Favoriten), bestimmt die Serie über die
+  IMDb-Nummer bzw. das Jahr von Serienstream
+- Untertitel mit a4kSubtitles: xStream trägt beim Abspielen einer Folge das
+  Startjahr der Serie (von TMDB) bei a4kSubtitles ein. Ohne dieses Jahr
+  fragt a4kSubtitles Addic7ed gar nicht erst - und es holt das Jahr selbst
+  bei IMDb, das die Abfrage derzeit oft abweist
 - Serienstream verlangt kein Benutzerkonto mehr: E-Mail und Passwort unter
   Einstellungen > Konto entfallen (sie wurden längst nicht mehr benutzt)
 - Trailer: auf der Seite eines Films oder einer Serie steht neben „Info“ der
