@@ -19,7 +19,7 @@
 		</assets>
 	</extension>
 </addon>
-<addon id="plugin.video.xstream" name="xStream" version="5.0.78" provider-name="QuoVadis">
+<addon id="plugin.video.xstream" name="xStream" version="5.0.80" provider-name="QuoVadis">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="script.module.requests"/>

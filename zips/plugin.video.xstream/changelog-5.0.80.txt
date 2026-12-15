@@ -1,10 +1,24 @@
-xStream 5.0.78
+xStream 5.0.80
 
 Enthaltene Seiten
 - einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Kinox, Megakino, OHA,
   Serienstream, Streamcloud, WNT TV
 
 Neu und verbessert
+- Suche: die xStream-Suchansicht (Verlauf, Vorschläge, Cover) ist jetzt immer
+  da - bei der globalen Suche und der Titelsuche der Seiten. Der Schalter
+  dafür ist weg; Kodis Tastatur gibt es nur noch über das Suchfeld der
+  Ansicht
+- Meine Liste: als zweite Zeile die Site-Plugins (die eingeschalteten, wie im
+  Hauptmenü). Oben stehen dazu Name, Domain, Version und ob die Seite in der
+  globalen Suche ist. OK oder „Öffnen“ öffnet das Menü der Seite (dort ist
+  auch ihre eigene Suche); Meine Liste schließt sich dafür, Zurück führt ins
+  Hauptmenü von xStream
+- Meine Liste: oben rechts eine Symbolleiste - von den Knöpfen mit Hoch
+  erreichbar: Globale Suche, Aktualisieren (Favoriten, TMDB-Angaben,
+  Serienstream-Zeilen und Site-Plugins neu holen; das Symbol dreht sich,
+  solange es läuft), xStream-Einstellungen, ResolveURL-Einstellungen und
+  Support-Informationen (Versionen, Site-Plugins, FlareSolverr)
 - „Nächste Folge“ am Ende einer Folge zählt jetzt sichtbar herunter
   („Nächste Folge in 10 s“, „… 9 s“ …) und startet die nächste Folge dann
   selbst. OK startet sofort, Zurück bricht ab; pausiert das Video, hält der
