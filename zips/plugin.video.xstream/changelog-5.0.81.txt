@@ -1,10 +1,22 @@
-xStream 5.0.80
+xStream 5.0.81
 
 Enthaltene Seiten
 - einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Kinox, Megakino, OHA,
   Serienstream, Streamcloud, WNT TV
 
 Neu und verbessert
+- Wiedergabeliste: während eine Folge läuft, löst xStream die nächste schon
+  im Hintergrund auf (Hosterliste, Hoster-Link, ResolveURL - mit dem Hoster
+  der laufenden Folge zuerst). Weiter, „Nächste Folge“ und das Ende der
+  Folge starten sie dann ohne diese Wartezeit; xStream prüft den Link vorher
+  kurz und löst sonst wie bisher auf. Gilt, wenn beim Weiterschalten nicht
+  nach dem Hoster gefragt wird; abschaltbar unter Allgemein („Nächste Folge
+  im Voraus auflösen“)
+- Meine Liste: eine Kachel öffnet jetzt immer die Seite des Titels, auch in
+  Weiterschauen und Neue Folgen (bisher startete sie dort gleich die Folge
+  bzw. den Film). Gleich abspielen geht weiterhin mit dem Knopf
+  „Fortsetzen“/„Abspielen“ oben. In Weiterschauen zeigen die Folgen das Bild
+  der Serie wie in den anderen Zeilen statt eines Standbilds der Folge
 - Suche: die xStream-Suchansicht (Verlauf, Vorschläge, Cover) ist jetzt immer
   da - bei der globalen Suche und der Titelsuche der Seiten. Der Schalter
   dafür ist weg; Kodis Tastatur gibt es nur noch über das Suchfeld der
@@ -83,9 +95,9 @@ Neu und verbessert
   offenen Folgen), Meine Filme, Alles gesehen (auch laufende Serien, deren nächste
   Folge erst kommt - mit ihrem Erscheinen stehen sie wieder unter Meine
   Serien) und von Serienstream („Beliebte Serien“) „Neue Staffeln diese
-  Woche“ und „Meistgesehen gerade“. Kacheln mit einer Folge starten sie
-  gleich (über die Portalseite, mit Wiedergabeliste der Staffel), sonst
-  öffnet ein Klick die Portalseite. Derselbe Film von zwei Seiten steht nur
+  Woche“ und „Meistgesehen gerade“. Ein Klick auf eine Kachel öffnet die
+  Portalseite; der Knopf „Fortsetzen“/„Abspielen“ startet gleich (mit
+  Wiedergabeliste der Staffel). Derselbe Film von zwei Seiten steht nur
   einmal da. Die TMDb-Angaben werden gemerkt (Serien 12 Stunden, Filme 7
   Tage), die Serienstream-Zeilen 6 Stunden - nur das erste Öffnen dauert ein
   paar Sekunden. Abschaltbar unter Allgemein
