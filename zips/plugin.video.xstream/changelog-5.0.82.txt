@@ -1,10 +1,29 @@
-xStream 5.0.81
+xStream 5.0.82
 
 Enthaltene Seiten
 - einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Kinox, Megakino, OHA,
   Serienstream, Streamcloud, WNT TV
 
 Neu und verbessert
+- HD Filme und KinoGer: der Link zum Player devideosrc wurde bisher
+  verworfen (ResolveURL kennt ihn nicht). Jetzt holt xStream die Hoster
+  dahinter (Dropload, Supervideo, Doodstream ...) und hängt sie an die
+  Hosterliste an - gut, wenn die übrigen Hoster einen Film schon gelöscht
+  haben. Streamcloud nutzt dafür denselben Weg wie bisher
+- KinoGer: Filme bekamen einen Serientitel mit. Der Player fragte TMDB dann
+  nach einer Serie und fand nichts - ohne Darsteller und ohne IMDb-Nummer,
+  auch für die Untertitelsuche. Jetzt nur noch bei Serien; alte Links und
+  Favoriten von Filmen gelten im Player trotzdem als Film
+- Domainprüfung beim Start: zieht eine Seite unter gleichem Namen um
+  (kinoger.fun -> kinoger.bar, streamcloud.date -> streamcloud.ws,
+  hd-filme.lol -> hdfilme-tv.co, megakino20.com -> megakino33.com),
+  übernimmt xStream die neue Domain. Bisher galt das als fremde Domain:
+  die alte blieb stehen und die Seite flog aus der globalen Suche.
+  Weiterleitungen auf fremde Seiten (Werbe-Parkseiten) bleiben außen vor.
+  Antwortet eine Seite über http mit einem Fehler, fragt xStream noch über
+  https nach (Megakino)
+- Neue Vorgabe-Domains: kinoger.bar, streamcloud.ws, www.hdfilme-tv.co,
+  megakino33.com
 - Wiedergabeliste: während eine Folge läuft, löst xStream die nächste schon
   im Hintergrund auf (Hosterliste, Hoster-Link, ResolveURL - mit dem Hoster
   der laufenden Folge zuerst). Weiter, „Nächste Folge“ und das Ende der
