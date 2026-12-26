@@ -1,10 +1,27 @@
-xStream 5.0.82
+xStream 5.0.87
 
 Enthaltene Seiten
 - einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Kinox, Megakino, OHA,
   Serienstream, Streamcloud, WNT TV
 
 Neu und verbessert
+- Meine Liste: Runter in der untersten Reihe springt wieder zur ersten Reihe
+- „Manuelle Aktualisierung starten“ (ResolveURL) gibt es jetzt auch in den
+  Einstellungen unter Updates - bisher nur in der Listenansicht
+- xStream öffnet sich jetzt mit Meine Liste; Zurück verlässt xStream. Wer
+  lieber die bisherige Listenansicht möchte: Einstellungen, Allgemein,
+  „Meine Liste als Startansicht“ ausschalten
+- Menü-Taste im Player: bei Serien zeigt die Info-Ansicht jetzt die
+  Darsteller der laufenden Folge (Hauptbesetzung, dann Gastdarsteller).
+  Kennt TMDB für die Folge keine, wie bisher die Besetzung der ganzen Serie
+- Meine Liste schloss sich manchmal von selbst, kurz nachdem man sie
+  geöffnet hatte - und danach immer wieder. Auslöser: zweimal OK auf
+  „xStream“ im Startbildschirm öffnete die Seite zweimal übereinander.
+  Jetzt öffnet sie sich nur einmal; ist sie schon offen, aber verdeckt,
+  kommt sie wieder nach vorn. Verdeckte Seiten (Meine Liste, Seite eines
+  Films oder einer Serie) schließen sich nur noch, wenn Kodi auf dem
+  Startbildschirm steht - vorher konnten sie dabei das Fenster schließen,
+  das gerade zu sehen war
 - HD Filme und KinoGer: der Link zum Player devideosrc wurde bisher
   verworfen (ResolveURL kennt ihn nicht). Jetzt holt xStream die Hoster
   dahinter (Dropload, Supervideo, Doodstream ...) und hängt sie an die
