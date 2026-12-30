@@ -1,10 +1,22 @@
-xStream 5.0.87
+xStream 5.0.88
 
 Enthaltene Seiten
-- einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Kinox, Megakino, OHA,
-  Serienstream, Streamcloud, WNT TV
+- einschalten, Filmpalast, HDFilme, KinoGer, KinoKiste, Megakino, OHA, Serienstream,
+  Streamcloud, WNT TV
 
 Neu und verbessert
+- HD Filme und KinoGer: Serien spielen wieder. Beide Seiten zeigen je Folge
+  nur noch tote Platzhalter; xStream holt die Hoster jetzt aus dem
+  Serien-Player der Seite
+- HD Filme (jetzt hdfilme-x.cc) und KinoGer (jetzt kinoger.rocks): Umzug
+  übernommen. Bei KinoGer ist die Domain-Überprüfung jetzt ab Werk an; damit
+  ist KinoGer auch in der globalen Suche, solange die Seite erreichbar ist
+- HD Filme: die Suche geht wieder (Cloudflare sperrte den bisherigen Weg)
+- KinoGer: Genre geht wieder
+- Megakino: Kollektionen gehen wieder
+- Kinokiste: weitere Seiten der Schauspielersuche gehen wieder
+- KinoX entfernt: die Hoster liegen dort hinter einem Captcha, abspielen
+  ließ sich nichts mehr
 - Meine Liste: Runter in der untersten Reihe springt wieder zur ersten Reihe
 - „Manuelle Aktualisierung starten“ (ResolveURL) gibt es jetzt auch in den
   Einstellungen unter Updates - bisher nur in der Listenansicht
